@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Participation 5: Js and event</title>
+    <link rel="stylesheet" href="Drill 1/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>
+            SUM OF TWO VARIABLES
+        </h1>
+
+        <form>
+
+            <label>  First Number:   </label>
+            <br>
+            <input type="number" id="1stid">
+           
+            <br>
+
+             <label>    Second number:   </label>
+            <br>
+            <input type="number" id="2ndid">
+    
+            <p id="Sigmaboi">
+                The sum of two variables is:
+            </p>
+            
+             <button type="button" class="btn btn-warning"  onclick="plus ()"; document.getElementById('72').innerHTML='The answer is: 72';">Calculate</button>
+            <button type="button" class="btn btn-warning" onclick="window.location.reload()">Reload</button>
+       
+         <script>
+        function plus(){
+        var var1 = Number(document.getElementById("num1").value);
+        var var2 = Number(document.getElementById("num2").value);
+        var var3 = var1 + var2;
+        document.getElementById("sigmaboi").innerHTML="The sum of two variables is: " + var3
+
+        } ;
+
+
+    </script>
+       
+       
+        </form>
+
+     </div>
+
+  
+</body>
+</html>
